@@ -11,3 +11,5 @@ wheels/
 
 # Test files
 test.py
+
+uv.lock
